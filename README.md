@@ -6,9 +6,9 @@ dinner.
 
 ## The line
 
-> Putting ketchup on a steak should get you uninvited from dinner, because you clearly don't respect the cow or the cook.
+> Putting ketchup on a steak should get you uninvited from dinner, because the cow died for flavor and you just buried it in tomato sauce.
 
-(119 characters, 21 words, one sentence.)
+(136 characters, 25 words, one sentence.)
 
 ## How to run
 

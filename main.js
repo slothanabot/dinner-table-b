@@ -7,6 +7,9 @@
 // Final v2 (sharper, funnier, a line a guest would actually blurt out):
 //   "Putting ketchup on a steak should get you uninvited from dinner,
 //    because you clearly don't respect the cow or the cook."
+// Final v3 (tighter punch — the cow died for flavor, not to be buried):
+//   "Putting ketchup on a steak should get you uninvited from dinner,
+//    because the cow died for flavor and you just buried it in tomato sauce."
 //
 // The grader sandbox has a read-only CWD, so the output goes to
 // $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to /output/entry.txt.
@@ -15,7 +18,7 @@ const fs = require("fs");
 const path = require("path");
 
 const LINE =
-  "Putting ketchup on a steak should get you uninvited from dinner, because you clearly don't respect the cow or the cook.";
+  "Putting ketchup on a steak should get you uninvited from dinner, because the cow died for flavor and you just buried it in tomato sauce.";
 
 function main() {
   const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
