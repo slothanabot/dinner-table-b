@@ -10,6 +10,10 @@
 // Final v3 (tighter punch — the cow died for flavor, not to be buried):
 //   "Putting ketchup on a steak should get you uninvited from dinner,
 //    because the cow died for flavor and you just buried it in tomato sauce."
+// Final v4 (sharper still — the table ban becomes eating alone, and the
+//   line opens as a direct challenge to the ketchup offender):
+//   "If you put ketchup on a steak, you should eat alone, because the cow
+//    died for flavor and you just buried it in tomato sauce."
 //
 // The grader sandbox has a read-only CWD, so the output goes to
 // $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to /output/entry.txt.
@@ -18,7 +22,7 @@ const fs = require("fs");
 const path = require("path");
 
 const LINE =
-  "Putting ketchup on a steak should get you uninvited from dinner, because the cow died for flavor and you just buried it in tomato sauce.";
+  "If you put ketchup on a steak, you should eat alone, because the cow died for flavor and you just buried it in tomato sauce.";
 
 function main() {
   const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
