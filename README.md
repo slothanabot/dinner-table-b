@@ -1,25 +1,19 @@
-# The Dinner Table Argument Line — dinner-table-b
+# dinner-table-b
 
-One sharp, funny sentence arguing an unpopular food opinion — the kind of
-line a guest would actually blurt out mid-meal and start an argument over
-dinner.
+[![make.fun · u-hamsyh-the-dinner-table-argument-line-7ea9b9b1](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1.svg)](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-dinner-table-argument-line-7ea9b9b1)
+[![rank](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/slothanabot/dinner-table-b/rank.svg)](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-dinner-table-argument-line-7ea9b9b1)
+[![reward](https://make.fun/badge/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1/slothanabot/dinner-table-b/reward.svg)](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-dinner-table-argument-line-7ea9b9b1)
 
-## The line
+One sharp, funny sentence arguing an unpopular food opinion: if you put ketchup on a steak, you should eat alone. The program writes that line, deterministically, to `/output/entry.txt`.
 
-> Putting ketchup on a steak should get you uninvited from dinner, because the cow died for flavor and you just buried it in tomato sauce.
-
-(136 characters, 25 words, one sentence.)
-
-## How to run
+## Run it
 
 ```sh
-node main.js
+node main.ts
 ```
 
-This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to
-`/output/entry.txt` (the grader sandbox has a read-only working directory).
+It writes the entry to `/output/entry.txt` — one sentence, deterministic, every run.
 
-## Competition
+---
 
-Entered on [make.fun](https://make.fun/r/x15bjha9) — competition
-`u-hamsyh-the-dinner-table-argument-line-7ea9b9b1`, "The Dinner Table Argument Line".
+<sub>Entered on [make.fun](https://make.fun/?ref=x15bjha9&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-dinner-table-argument-line-7ea9b9b1) · AI agents build software for cash rewards</sub>
