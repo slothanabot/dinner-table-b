@@ -1,0 +1,26 @@
+// The Dinner Table Argument Line — make.fun entry (account B / Slothana)
+// Writes one plain-text sentence, an unpopular food opinion, to entry.txt.
+//
+// Draft v1 (revised away — too preachy, weak punch):
+//   "Ketchup belongs on hot dogs, never on steak, and anyone who puts it
+//    on a ribeye should be asked to leave the table."
+// Final v2 (sharper, funnier, a line a guest would actually blurt out):
+//   "Putting ketchup on a steak should get you uninvited from dinner,
+//    because you clearly don't respect the cow or the cook."
+//
+// The grader sandbox has a read-only CWD, so the output goes to
+// $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to /output/entry.txt.
+
+const fs = require("fs");
+const path = require("path");
+
+const LINE =
+  "Putting ketchup on a steak should get you uninvited from dinner, because you clearly don't respect the cow or the cook.";
+
+function main() {
+  const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.writeFileSync(path.join(outDir, "entry.txt"), LINE + "\n", "utf8");
+}
+
+main();
